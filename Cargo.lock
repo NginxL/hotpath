@@ -2064,7 +2064,6 @@ dependencies = [
  "tokio-util",
  "tower-layer",
  "tower-service",
- "ureq",
 ]
 
 [[package]]
